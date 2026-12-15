@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#121d35">
+<title>일론과 함께 하는 여정</title>
+<meta name="description" content="테슬라와 스페이스X의 국내외 뉴스, SNS, 유튜브 소식을 한글로 모아 봅니다.">
+<meta property="og:title" content="일론과 함께 하는 여정">
+<meta property="og:description" content="테슬라와 스페이스X의 국내외 뉴스, SNS, 유튜브 소식을 한글로 모아 봅니다.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23264a8c'/%3E%3Cpath d='M16 4c3 3 4 7 4 11v5h-8v-5c0-4 1-8 4-11z' fill='%23edf2f8'/%3E%3Cpath d='M13 21h6l-3 8z' fill='%23f5cf86'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <img class="hero-photo" src="hero.webp" alt="지구 궤도에서 구름 덮인 지구를 배경으로 비행하는 스타십 S41" fetchpriority="high">
+  <div class="hero-in wrap">
+    <h1>일론과 함께 <span>하는 여정</span></h1>
+    <p class="updated" id="updated" role="status"></p>
+    <div class="lead" id="lead"></div>
+  </div>
+</header>
+
+<nav class="bar" aria-label="피드 필터">
+  <div class="wrap bar-in">
+    <div class="row">
+      <div class="chips" id="companies" role="group" aria-label="회사"></div>
+      <button class="add" id="add" type="button">회사 추가</button>
+    </div>
+    <div class="row">
+      <div class="tabs" id="kinds" role="group" aria-label="종류"></div>
+      <button class="orig" id="orig" type="button" aria-pressed="false">원문 보기</button>
+      <input id="search" type="search" placeholder="제목, 매체, 계정 검색" aria-label="검색" autocomplete="off">
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main"></main>
+
+<button class="fresh" id="fresh" type="button" hidden></button>
+
+<footer class="wrap foot">
+  <div class="foot-top">
+    <p id="status"></p>
+    <button type="button" id="refresh">지금 업데이트</button>
+  </div>
+  <details>
+    <summary>수집 중인 소스</summary>
+    <ul id="sources"></ul>
+  </details>
+</footer>
+
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <form id="form" novalidate>
+    <h2 id="dialog-title"></h2>
+    <div class="two">
+      <label>한글 이름<input name="name" maxlength="40" placeholder="엔비디아"></label>
+      <label>영문 이름<input name="nameEn" maxlength="60" placeholder="NVIDIA"></label>
+    </div>
+    <p class="hint">이름만 적어도 국내외 뉴스를 모읍니다. 아래는 한 줄에 하나씩 적어 주세요.</p>
+    <label>X 계정<textarea name="x" rows="3" placeholder="@nvidia"></textarea></label>
+    <label>유튜브 채널<textarea name="youtube" rows="3" placeholder="@NVIDIA"></textarea></label>
+    <label>RSS 주소<textarea name="feeds" rows="2" placeholder="https://"></textarea></label>
+    <label>관련 키워드<textarea name="keywords" rows="3" placeholder="젠슨 황"></textarea></label>
+    <p class="error" id="error" role="alert"></p>
+    <div class="actions">
+      <button type="button" class="danger" id="remove">회사 삭제</button>
+      <span></span>
+      <button type="button" id="cancel">취소</button>
+      <button type="submit" class="primary" id="save">저장</button>
+    </div>
+  </form>
+</dialog>
+<script src="app.js" type="module"></script>
+</body>
+</html>

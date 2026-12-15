@@ -1,0 +1,270 @@
+[
+  {
+    "id": "tesla",
+    "name": "테슬라",
+    "nameEn": "Tesla",
+    "color": "#ff8585",
+    "keywords": [
+      "테슬라",
+      "Tesla",
+      "TSLA",
+      "FSD",
+      "Cybercab",
+      "사이버캡",
+      "Robotaxi",
+      "로보택시",
+      "Cybertruck",
+      "사이버트럭",
+      "Optimus",
+      "옵티머스",
+      "Model Y",
+      "Model 3",
+      "모델Y",
+      "모델3",
+      "Supercharger",
+      "Autopilot",
+      "Megapack",
+      "Powerwall",
+      "Giga Texas",
+      "Giga Berlin"
+    ],
+    "newsKo": [
+      "intitle:테슬라"
+    ],
+    "newsEn": [
+      "intitle:Tesla"
+    ],
+    "x": [
+      {
+        "handle": "Tesla"
+      },
+      {
+        "handle": "elonmusk",
+        "onlyRelated": true
+      },
+      {
+        "handle": "SawyerMerritt",
+        "onlyRelated": true
+      },
+      {
+        "handle": "wholemars",
+        "onlyRelated": true
+      },
+      {
+        "handle": "teslaownersSV",
+        "onlyRelated": true
+      },
+      {
+        "handle": "Teslarati",
+        "onlyRelated": true
+      }
+    ],
+    "youtube": [
+      {
+        "id": "UC5WjFrtBdufl6CZojX3D8dQ",
+        "name": "Tesla"
+      },
+      {
+        "id": "UCagiBBx1prefrlsDzDxuA9A",
+        "name": "Solving The Money Problem",
+        "onlyRelated": true
+      },
+      {
+        "id": "UCjzi56cxvmEDwjo1Bd2Yxpg",
+        "name": "The Electric Viking",
+        "onlyRelated": true
+      },
+      {
+        "id": "UCj--iMtToRO_cGG_fpmP5XQ",
+        "name": "Munro Live",
+        "onlyRelated": true
+      },
+      {
+        "id": "UCMXzc5fADodNEdkSbHXZlpg",
+        "name": "AI DRIVR"
+      },
+      {
+        "id": "UChzFLoyxaX_dBuhT31CezEA",
+        "name": "BestInTESLA"
+      },
+      {
+        "id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+        "name": "안될공학",
+        "onlyRelated": true
+      },
+      {
+        "id": "UCkinYTS9IHqOEwR1Sze2JTw",
+        "name": "SBS 뉴스",
+        "onlyRelated": true
+      }
+    ],
+    "bluesky": [
+      {
+        "handle": "electrek.co",
+        "onlyRelated": true
+      }
+    ],
+    "feeds": [
+      {
+        "url": "https://electrek.co/guides/tesla/feed/",
+        "name": "Electrek"
+      },
+      {
+        "url": "https://www.teslarati.com/feed/",
+        "name": "Teslarati",
+        "onlyRelated": true
+      },
+      {
+        "url": "https://www.notateslaapp.com/rss",
+        "name": "Not a Tesla App"
+      },
+      {
+        "url": "https://insideevs.com/rss/articles/all/",
+        "name": "InsideEVs",
+        "onlyRelated": true
+      }
+    ]
+  },
+  {
+    "id": "spacex",
+    "name": "스페이스X",
+    "nameEn": "SpaceX",
+    "color": "#8fc4ff",
+    "keywords": [
+      "스페이스X",
+      "스페이스엑스",
+      "SpaceX",
+      "Starship",
+      "스타십",
+      "Super Heavy",
+      "Falcon 9",
+      "Falcon Heavy",
+      "팰컨",
+      "Starlink",
+      "스타링크",
+      "Raptor",
+      "Starbase",
+      "스타베이스",
+      "Booster",
+      "Crew Dragon",
+      "Cargo Dragon"
+    ],
+    "newsKo": [
+      "intitle:스페이스X OR intitle:스페이스엑스 OR intitle:스타십 OR intitle:스타링크"
+    ],
+    "newsEn": [
+      "intitle:SpaceX OR intitle:Starlink"
+    ],
+    "x": [
+      {
+        "handle": "SpaceX"
+      },
+      {
+        "handle": "Starlink"
+      },
+      {
+        "handle": "elonmusk",
+        "onlyRelated": true
+      },
+      {
+        "handle": "NASASpaceflight",
+        "onlyRelated": true
+      },
+      {
+        "handle": "SciGuySpace",
+        "onlyRelated": true
+      },
+      {
+        "handle": "Erdayastronaut",
+        "onlyRelated": true
+      },
+      {
+        "handle": "SawyerMerritt",
+        "onlyRelated": true
+      },
+      {
+        "handle": "Teslarati",
+        "onlyRelated": true
+      }
+    ],
+    "youtube": [
+      {
+        "id": "UCtI0Hodo5o5dUb67FeUjDeA",
+        "name": "SpaceX"
+      },
+      {
+        "id": "UCSUu1lih2RifWkKtDOJdsBA",
+        "name": "NASASpaceflight",
+        "onlyRelated": true
+      },
+      {
+        "id": "UC6uKrU_WqJ1R2HMTY3LIx5Q",
+        "name": "Everyday Astronaut",
+        "onlyRelated": true
+      },
+      {
+        "id": "UCBNHHEoiSF8pcLgqLKVugOw",
+        "name": "Marcus House"
+      },
+      {
+        "id": "UC1XvxnHFtWruS9egyFasP1Q",
+        "name": "What about it!?"
+      },
+      {
+        "id": "UCy6Q9UCG7Wa-N7nht2BFrHA",
+        "name": "CSI Starbase"
+      },
+      {
+        "id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+        "name": "안될공학",
+        "onlyRelated": true
+      },
+      {
+        "id": "UCkinYTS9IHqOEwR1Sze2JTw",
+        "name": "SBS 뉴스",
+        "onlyRelated": true
+      }
+    ],
+    "bluesky": [
+      {
+        "handle": "nasaspaceflight.com",
+        "onlyRelated": true
+      },
+      {
+        "handle": "spaceflightnow.com",
+        "onlyRelated": true
+      },
+      {
+        "handle": "planet4589.bsky.social",
+        "onlyRelated": true
+      }
+    ],
+    "feeds": [
+      {
+        "url": "https://www.nasaspaceflight.com/feed/",
+        "name": "NASASpaceflight",
+        "onlyRelated": true
+      },
+      {
+        "url": "https://spacenews.com/feed/",
+        "name": "SpaceNews",
+        "onlyRelated": true
+      },
+      {
+        "url": "https://arstechnica.com/space/feed/",
+        "name": "Ars Technica",
+        "onlyRelated": true
+      },
+      {
+        "url": "https://spaceflightnow.com/feed/",
+        "name": "Spaceflight Now",
+        "onlyRelated": true
+      },
+      {
+        "url": "https://www.space.com/feeds/tag/spacex",
+        "name": "Space.com",
+        "onlyRelated": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+name: 뉴스 업데이트
+
+on:
+  schedule:
+    - cron: "13 */3 * * *" # 3시간마다 (한국 시각 0, 3, 6 … 21시 13분)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - id: pages
+        uses: actions/configure-pages@v6
+      # 지난 글과 번역을 이어받아 새 글만 번역한다
+      - uses: actions/cache@v6
+        with:
+          path: data
+          key: feed-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: feed-
+      - run: node server.mjs --build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5
