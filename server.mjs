@@ -415,9 +415,8 @@ async function build() {
   console.log(`소스 ${ok}/${sources.size}곳 성공, 글 ${items.size}건, 번역 안 된 글 ${untranslated()}건`);
   if (!ok || !items.size) throw new Error('수집된 소식이 없어 사이트를 만들지 않습니다.');
 
-  // 자동 업데이트는 한국 시각 0, 3, 6 … 21시 13분에 시작한다 (.github/workflows/update.yml)
-  const slot = 13 * MIN;
-  const next = Math.floor((Date.now() - slot) / EVERY) * EVERY + EVERY + slot;
+  // GitHub가 30분마다 확인해 3시간쯤 지나면 다시 만든다 (.github/workflows/update.yml)
+  const next = Date.now() + EVERY;
   cache = null;
   const data = JSON.parse(feed());
   Object.assign(data, { version: Date.now(), status: { ...data.status, next, running: false } });

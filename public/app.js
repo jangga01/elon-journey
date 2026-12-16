@@ -116,7 +116,7 @@ function renderUpdated() {
   const s = data.status, next = new Date(s.next).toLocaleTimeString('ko-KR', { hour: 'numeric', minute: '2-digit' });
   const doing = s.running && `지금 업데이트 중 (${s.done}/${s.total})`;
   $('updated').replaceChildren(...(s.updatedAt
-    ? [el('strong', {}, `${stamp(s.updatedAt)} 업데이트`), ', ' + (doing || `다음은 ${next}`)]
+    ? [el('strong', {}, `${stamp(s.updatedAt)} 업데이트`), ', ' + (doing || (!STATIC ? `다음은 ${next}` : s.next > Date.now() ? `다음은 ${next}쯤` : '다음 업데이트를 기다리는 중'))]
     : [el('strong', {}, doing || '첫 업데이트 준비 중')]));
 }
 
